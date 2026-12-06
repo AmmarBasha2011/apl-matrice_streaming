@@ -1,0 +1,20 @@
+{
+  "name": "matrice_streaming",
+  "package": "matrice_streaming",
+  "version": "1.0.0",
+  "title": "مكتبة matrice_streaming — مكتبة matrice_streaming للغة APL للغة APL",
+  "description": "مكتبة matrice_streaming للغة APL. كلمات عربية للغة APL تلف حزمة matrice_streaming.",
+  "entry": "matrice_streaming_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "matrice_streaming"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "matrice_streaming"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-matrice_streaming"
+}
