@@ -3,7 +3,7 @@
  "package": "matrice_streaming",
  "version": "1.0.0",
  "title": "مكتبة matrice_streaming للغة APL",
- "description": "مكتبة matrice_streaming للغة APL. كلمات عربية للغة APL تلف حزمة matrice_streaming.",
+ "description": "بثّ الكاميرات لخدمات Matrice بأسماء عربية: إعداد فكّ ترميز NVDEC وإدارة الكاميرات.",
  "entry": "matrice_streaming_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
